@@ -1,0 +1,23 @@
+# Segredos gerados localmente — NUNCA comite
+.env
+.env.generated
+*.env
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Docker volumes
+mysql_data/
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# CS2 server (muito grande para o git)
+cs2-server/
+steamcmd/
